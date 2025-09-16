@@ -1,0 +1,48 @@
+/* Siga as orientações no arquivo README para concluir o exercício */
+
+.container {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: green;
+}
+
+.cabecalho{
+    background-color: #ffff;
+    text-align: center;
+    align-content: center;
+
+}
+
+.titulo{
+    color: green;
+    font-weight: bold;
+    font-size: 32px;
+}
+
+.subtitulo{
+    color: green;
+}
+
+
+.conteudo{
+    background-color: whitesmoke;
+    color: green
+}
+
+.container{
+    color: blue;
+}
+
+
+/*
+
+Desafio 1
+Sem aplicar uma classe específica para "Título do Parágrafo", crie uma regra para que somente os elementos com a tag p que sejam "filhos" da div "conteudo" tenham cor #E4005A e um tamanho de 42px.
+
+Desafio 2
+Altere o HTML. Adicione um novo parágrafo para div "cabecalho" de maneira que esta div tenha 4 filhos do tipo p.
+Altere o CSS de forma que apenas o terceiro parágrafo filho de div "conteudo" tenha a cor roxa e subscrito.
+
+Desafio 3
+Altere o CSS de forma que, quando a janela tiver menos de 480px de largura, div "container" tenha fundo azul (usar lightblue, #ADD8E6).
+*/
